@@ -1,13 +1,13 @@
 {
-  "name": "mattermost-desktop",
-  "productName": "Mattermost",
-  "version": "6.5.0-develop.1",
-  "description": "Mattermost",
+  "name": "nexatalk-desktop",
+  "productName": "NexaTalk",
+  "version": "1.0.0",
+  "description": "NexaTalk — Nền tảng Giao tiếp & Cộng tác Doanh nghiệp",
   "main": "dist/index.js",
-  "author": "Mattermost, Inc. <feedback@mattermost.com>",
+  "author": "SherwinVN (Le Van Trung) <levantrungeale28595@gmail.com>",
   "license": "Apache-2.0",
-  "desktopName": "com.Mattermost.Desktop",
-  "homepage": "https://mattermost.com",
+  "desktopName": "com.vantrungit.nexatalk.desktop",
+  "homepage": "https://nexatalk.vantrungit.com",
   "engines": {
     "node": ">=24.0.0"
   },
