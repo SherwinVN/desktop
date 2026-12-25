@@ -56,6 +56,14 @@ exports.default = async function afterPack(context) {
         if (context.electronPlatformName === 'linux') {
             context.targets.forEach(fixSetuid(context));
         }
+
+        if ((context.electronPlatformName === 'darwin' || context.electronPlatformName === 'mas') && !process.env.CSC_LINK) {
+            const appBundle = path.join(context.appOutDir, getAppFileName(context));
+            const signResult = spawnSync('codesign', ['--force', '--deep', '--sign', '-', appBundle], {stdio: 'inherit'});
+            if (signResult.status !== 0) {
+                throw new Error(`Failed to deep ad-hoc sign ${appBundle}`);
+            }
+        }
     } catch (error) {
         console.error('afterPack error: ', error);
         // eslint-disable-next-line no-process-exit
