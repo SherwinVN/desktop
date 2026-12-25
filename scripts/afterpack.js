@@ -2,6 +2,7 @@
 // See LICENSE.txt for license information.
 
 const {spawnSync} = require('child_process');
+const fs = require('fs');
 const path = require('path');
 
 const {flipFuses, FuseVersion, FuseV1Options} = require('@electron/fuses');
@@ -22,12 +23,13 @@ function fixSetuid(context) {
 }
 
 function getAppFileName(context) {
+    const product = context.packager.appInfo.productFilename;
     switch (context.electronPlatformName) {
     case 'win32':
-        return `${context.packager.appInfo.productFilename}.exe`;
+        return fs.existsSync(path.join(context.appOutDir, 'NexaTalk.exe')) ? 'NexaTalk.exe' : `${product}.exe`;
     case 'darwin':
     case 'mas':
-        return `${context.packager.appInfo.productFilename}.app`;
+        return fs.existsSync(path.join(context.appOutDir, 'NexaTalk.app')) ? 'NexaTalk.app' : `${product}.app`;
     case 'linux':
         return context.packager.executableName;
     default:

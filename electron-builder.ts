@@ -59,7 +59,7 @@ const config = {
     ],
     protocols: [
         {
-            name: 'Mattermost',
+            name: 'NexaTalk',
             schemes: [
                 'mattermost',
             ],
@@ -69,7 +69,7 @@ const config = {
     afterPack: 'scripts/afterpack.js',
     deb: {
         artifactName: '${version}/${name}_${version}-1_${arch}.${ext}',
-        synopsis: 'Mattermost Desktop App',
+        synopsis: 'NexaTalk Desktop App',
         depends: [
             'libnotify4',
             'libxtst6',
@@ -142,7 +142,7 @@ const config = {
         extendInfo: {
             NSMicrophoneUsageDescription: 'Microphone access is used to capture audio for voice communication and recordings.',
             NSCameraUsageDescription: 'Camera access is used to capture video for video conferencing and recordings.',
-            NSFocusStatusUsageDescription: 'Focus status is used by Mattermost to determine whether to send notifications or not.',
+            NSFocusStatusUsageDescription: 'Focus status is used by NexaTalk to determine whether to send notifications or not.',
             LSFileQuarantineEnabled: true,
         },
         x64ArchFiles: '**/node_modules/@koromix/koffi-darwin-*/darwin_*/koffi.node',
