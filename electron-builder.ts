@@ -94,7 +94,7 @@ const config = {
             'flatpak',
         ],
         appId: 'com.vantrungit.nexatalk.desktop',
-        executableName: 'com.Mattermost.Desktop',
+        executableName: 'com.vantrungit.nexatalk.desktop',
         desktop: {
             entry: {
                 StartupWMClass: pkg.desktopName,
