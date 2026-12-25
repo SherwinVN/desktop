@@ -185,8 +185,8 @@ const config = {
     },
     win: {
         target: [
+            'nsis',
             'zip',
-            'msi',
         ],
         extraFiles: [
             {

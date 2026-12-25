@@ -78,7 +78,8 @@ jobs:
         with:
           name: nexatalk-desktop-windows
           path: |
-            release/**/*.exe
+            release/1.0.0/*.exe
+            release/1.0.0/*.zip
 
   publish-release:
     name: Publish GitHub Release
